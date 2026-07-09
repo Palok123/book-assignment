@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>update-book</title>
+</head>
+<body>
+  <h1>update the book data </h1>
+    <form action="/book-update-successfull/<%= books[0].id %>" method="post">
+
+        <label for="title">Book name:</label><br>
+        <input
+            type="text"
+            id="title"
+            name="bookName"
+            
+           value="<%= books[0].bookName %>"
+        ><br><br>
+
+        <label for="author">Author:</label><br>
+        <input
+            type="text"
+            id="author"
+            name="author"
+           value="<%= books[0].author %>"
+        ><br><br>
+
+        <label for="bookId">bookId:</label><br>
+        <input
+            type="text"
+            id="bookId"
+            name="bookId"
+            value="<%= books[0].bookId %>"
+        ><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+</html>

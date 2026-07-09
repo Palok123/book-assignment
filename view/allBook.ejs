@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/home.css">
+  <title>All Book</title>
+</head>
+<body>
+     <h1>All the book are  here </h1>
+      <div class="book-header">
+          <p>Name</p>
+          <p>Author</p>
+          <p>Book Id</p>
+          <p>Action</p>
+      </div>
+     <% booklist.forEach((book)=>{ %>
+      <div class="book">
+           <p><%= book.bookName %></p>
+           <p><%= book.author %></p>
+           <p><%= book.bookId %></p>
+           <div class="action">
+              <a class="edit" href="/edit-book/<%= book.id %>">Edit</a>
+              <a class="delete" href="/delete-book/<%= book.id %>">Dlete</a>
+           </div>
+        
+     </div>
+     <% }) %>
+</body>
+</html>
